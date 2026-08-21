@@ -1,0 +1,2 @@
+import { Page } from '@playwright/test';
+export class ProfilePage { readonly heading=this.page.getByRole('heading',{name:'Profile'}); readonly editButton=this.page.getByRole('button',{name:'Edit'}); readonly inAppSwitch=this.page.getByRole('switch').first(); readonly emailSwitch=this.page.getByRole('switch').nth(1); readonly deleteButton=this.page.getByRole('button',{name:'Delete account'}); constructor(private readonly page:Page){} async open(){await this.page.goto('https://lightwave.qa.psyhire.aptagrim.co.uk/profile');} }

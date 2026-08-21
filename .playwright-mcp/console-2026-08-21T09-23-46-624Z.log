@@ -1,0 +1,5 @@
+[      85ms] [LOG] {shouldLoadPermissions: false, hasHydratedPermissions: false} @ https://lightwave.qa.psyhire.aptagrim.co.uk/_next/static/chunks/app/layout-525d54cc935951a3.js:0
+[   99264ms] [LOG] {shouldLoadPermissions: true, hasHydratedPermissions: false} @ https://lightwave.qa.psyhire.aptagrim.co.uk/_next/static/chunks/app/layout-525d54cc935951a3.js:0
+[   99409ms] [LOG] {shouldLoadPermissions: true, hasHydratedPermissions: false} @ https://lightwave.qa.psyhire.aptagrim.co.uk/_next/static/chunks/app/layout-525d54cc935951a3.js:0
+[   99410ms] [LOG] {shouldLoadPermissions: true, hasHydratedPermissions: true} @ https://lightwave.qa.psyhire.aptagrim.co.uk/_next/static/chunks/app/layout-525d54cc935951a3.js:0
+[   99746ms] [LOG] link {id: 1, title: Organization Profile, href: /settings/organization-profile, imageURL: /assets/settingsIcons/org_profile.svg, disabled: false} @ https://lightwave.qa.psyhire.aptagrim.co.uk/_next/static/chunks/app/(dashboard)/layout-be9b52d863275497.js:13

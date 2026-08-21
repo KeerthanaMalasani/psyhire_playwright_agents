@@ -1,0 +1,4 @@
+44. [GET] https://lightwave.qa.psyhire.aptagrim.co.uk/api/auth/session => [200] 
+45. [POST] https://auth-api.qa.psyhire.aptagrim.co.uk/user-config/user-auth/api/v1/send-otp/ => [200] 
+
+Note: 43 static requests not shown, run with "static" option to see them.

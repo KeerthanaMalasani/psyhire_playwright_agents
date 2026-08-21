@@ -1,0 +1,2 @@
+import { Page } from '@playwright/test';
+export class SettingsPage { readonly heading=this.page.getByRole('heading',{name:'Organization Profile'}); readonly saveButton=this.page.getByRole('button',{name:'Save Changes'}); readonly organizationName=this.page.getByRole('textbox',{name:'Organization Name'}); readonly timezone=this.page.getByRole('combobox',{name:'Select timezone'}); constructor(private readonly page:Page){} async open(){await this.page.goto('https://lightwave.qa.psyhire.aptagrim.co.uk/settings/organization-profile');} }

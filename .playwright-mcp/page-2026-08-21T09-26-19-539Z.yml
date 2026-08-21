@@ -1,0 +1,74 @@
+- generic [ref=f9e1]:
+  - alert [ref=f9e9]
+  - generic [ref=f9e10]:
+    - complementary [ref=f9e12]:
+      - generic [ref=f9e13]:
+        - generic [ref=f9e14]:
+          - img "logo" [ref=f9e16]
+          - heading "psyHire." [level=1] [ref=f9e238]
+        - generic [ref=f9e17]:
+          - generic:
+            - generic:
+              - img "Dashboard"
+            - paragraph: Dashboard
+          - link [ref=f9e239] [cursor=pointer]:
+            - /url: /jobs
+            - img "Jobs" [ref=f9e20]
+            - paragraph [ref=f9e240]: Jobs
+          - link [ref=f9e241] [cursor=pointer]:
+            - /url: /assessments?tab=library&view=grid
+            - img "Assessments" [ref=f9e23]
+            - paragraph [ref=f9e242]: Assessments
+          - link [ref=f9e243] [cursor=pointer]:
+            - /url: /applicants
+            - img "Applicants" [ref=f9e26]
+            - paragraph [ref=f9e244]: Applicants
+          - generic:
+            - generic:
+              - img "Reports"
+            - paragraph: Reports
+          - generic:
+            - generic:
+              - img "Messaging"
+            - paragraph: Messaging
+      - generic [ref=f9e27]:
+        - link [ref=f9e245] [cursor=pointer]:
+          - /url: /notification
+          - img "Notification" [ref=f9e31]
+          - paragraph [ref=f9e246]: Notification
+        - link [ref=f9e247] [cursor=pointer]:
+          - /url: /settings/organization-profile?from=%2Fdashboard
+          - img "Settings" [ref=f9e34]
+          - paragraph [ref=f9e248]: Settings
+        - button "admin" [expanded] [ref=f9e35]:
+          - img "admin" [ref=f9e37]
+          - generic [ref=f9e250]: Profile
+        - dialog [ref=f9e254]:
+          - generic [ref=f9e255]:
+            - img "admin" [ref=f9e257]
+            - generic [ref=f9e258]:
+              - paragraph [ref=f9e259]: admin
+              - paragraph [ref=f9e260]: brightwave@web-library.net
+          - generic [ref=f9e262]:
+            - link "Profile" [active] [ref=f9e263] [cursor=pointer]:
+              - /url: /profile
+            - button "Logout" [ref=f9e268]
+    - main [ref=f9e38]:
+      - generic [ref=f9e40]:
+        - generic [ref=f9e41]:
+          - heading "Notifications" [level=1] [ref=f9e42]
+          - paragraph [ref=f9e43]: Stay updated with important activities, hiring updates, and system alerts related to your work.
+        - generic [ref=f9e45]:
+          - generic [ref=f9e46]:
+            - tablist [ref=f9e47]:
+              - tab "All" [selected] [ref=f9e48] [cursor=pointer]
+              - tab "Alerts" [ref=f9e51] [cursor=pointer]
+              - tab "Mentions" [ref=f9e54] [cursor=pointer]
+            - generic [ref=f9e56]:
+              - button "Mark all as read" [ref=f9e57] [cursor=pointer]
+              - generic [ref=f9e62]:
+                - generic [ref=f9e63]: Date range
+                - combobox "Date range" [ref=f9e64]:
+                  - generic [ref=f9e70]: Last Week
+              - textbox [ref=f9e74]: LAST_WEEK
+          - tabpanel "All" [ref=f9e75]

@@ -1,0 +1,171 @@
+- generic [active] [ref=f10e1]:
+  - alert [ref=f10e9]
+  - generic [ref=f10e10]:
+    - complementary [ref=f10e12]:
+      - generic [ref=f10e13]:
+        - img "logo" [ref=f10e16]
+        - generic [ref=f10e17]:
+          - generic:
+            - generic:
+              - img "Dashboard"
+          - link [ref=f10e18] [cursor=pointer]:
+            - /url: /jobs
+            - img "Jobs" [ref=f10e20]
+          - link [ref=f10e21] [cursor=pointer]:
+            - /url: /assessments?tab=library&view=grid
+            - img "Assessments" [ref=f10e23]
+          - link [ref=f10e24] [cursor=pointer]:
+            - /url: /applicants
+            - img "Applicants" [ref=f10e26]
+          - generic:
+            - generic:
+              - img "Reports"
+          - generic:
+            - generic:
+              - img "Messaging"
+      - generic [ref=f10e27]:
+        - link [ref=f10e29] [cursor=pointer]:
+          - /url: /notification
+          - img "Notification" [ref=f10e31]
+        - link [ref=f10e32] [cursor=pointer]:
+          - /url: /settings/organization-profile?from=%2Fjobs
+          - img "Settings" [ref=f10e34]
+        - button "admin" [ref=f10e35]:
+          - img "admin" [ref=f10e37]
+          - generic: Profile
+    - main [ref=f10e38]:
+      - generic [ref=f10e41]:
+        - generic [ref=f10e42]:
+          - generic [ref=f10e43]:
+            - button "Go back" [ref=f10e44] [cursor=pointer]
+            - generic [ref=f10e47]:
+              - generic [ref=f10e48]:
+                - paragraph [ref=f10e49]: QA Engineer
+                - paragraph [ref=f10e50]: Active
+              - generic [ref=f10e51]:
+                - generic [ref=f10e52]: LIG001J29
+                - generic [ref=f10e53]: •
+                - generic [ref=f10e54]: Hyderabad, India
+                - generic [ref=f10e56]: •
+                - generic [ref=f10e57]: Remote
+          - generic [ref=f10e59]:
+            - button "Overview" [ref=f10e60] [cursor=pointer]
+            - button "Hiring Team" [ref=f10e62] [cursor=pointer]
+            - button "Applicant Pipeline" [ref=f10e64] [cursor=pointer]
+        - generic [ref=f10e67]:
+          - generic [ref=f10e68]:
+            - generic [ref=f10e69]:
+              - generic [ref=f10e70]:
+                - paragraph [ref=f10e71]: Job description
+                - paragraph [ref=f10e72]:
+                  - generic [ref=f10e73]: Created by admin
+                  - generic [ref=f10e74]: •
+                  - generic [ref=f10e75]: Opened 14 days ago
+                  - generic [ref=f10e76]: •
+                  - generic [ref=f10e77]: Expires in 11 days
+              - generic [ref=f10e79]:
+                - button "Job Description" [ref=f10e80] [cursor=pointer]
+                - button "Competencies" [ref=f10e82] [cursor=pointer]
+                - button "Skills" [ref=f10e83] [cursor=pointer]
+            - generic [ref=f10e85]:
+              - generic [ref=f10e86]:
+                - generic [ref=f10e87]:
+                  - generic [ref=f10e88]:
+                    - paragraph [ref=f10e89]: 1-2y
+                    - paragraph [ref=f10e90]: Experience
+                  - generic [ref=f10e91]:
+                    - paragraph [ref=f10e92]: Full-time
+                    - paragraph [ref=f10e93]: Job type
+                  - generic [ref=f10e94]:
+                    - paragraph [ref=f10e95]: Hidden
+                    - paragraph [ref=f10e96]: Salary
+                  - generic [ref=f10e97]:
+                    - paragraph [ref=f10e98]: "5"
+                    - paragraph [ref=f10e99]: Openings
+                - generic [ref=f10e101]:
+                  - paragraph [ref=f10e102]: The QA Engineer will be responsible for ensuring the quality and reliability of software products within the Information Technology & Services sector. Working remotely from Hyderabad, Telangana, this role involves designing and executing test plans, identifying defects, and collaborating with development teams to deliver robust software solutions. With 1-2 years of experience, the QA Engineer plays a crucial role in maintaining high standards and improving product quality throughout the development lifecycle.
+                  - heading "Role Details" [level=3] [ref=f10e103]
+                  - list [ref=f10e104]:
+                    - listitem [ref=f10e105]: "Job Type: Full-time"
+                    - listitem [ref=f10e106]: "Experience Required: 1-2 years"
+                    - listitem [ref=f10e107]: "Location: Hyderabad, Telangana"
+                    - listitem [ref=f10e108]: "Work Style: Remote"
+                    - listitem [ref=f10e109]: "Open Positions: 5"
+                  - heading "Responsibilities" [level=3] [ref=f10e110]
+                  - list [ref=f10e111]:
+                    - listitem [ref=f10e112]: Develop, document, and execute test cases and test scripts based on functional and technical specifications.
+                    - listitem [ref=f10e113]: Perform manual and automated testing to identify software defects and ensure product quality.
+                    - listitem [ref=f10e114]: Collaborate with software developers and product managers to understand requirements and resolve issues.
+                    - listitem [ref=f10e115]: Report and track bugs using appropriate tools and follow up on defect resolution.
+                    - listitem [ref=f10e116]: Participate in review meetings and contribute to continuous improvement of QA processes.
+                    - listitem [ref=f10e117]: Validate software functionality across different platforms and environments.
+                    - listitem [ref=f10e118]: Assist in the creation and maintenance of test automation frameworks.
+                    - listitem [ref=f10e119]: Ensure compliance with quality standards and best practices throughout the software development lifecycle.
+                  - heading "Requirements" [level=3] [ref=f10e120]
+                  - list [ref=f10e121]:
+                    - listitem [ref=f10e122]: Bachelor's degree in Computer Science, Information Technology, or a related field.
+                    - listitem [ref=f10e123]: 1-2 years of experience in software quality assurance or testing.
+                    - listitem [ref=f10e124]: Hands-on experience with manual and automated testing techniques.
+                    - listitem [ref=f10e125]: Familiarity with defect tracking and test management tools.
+                    - listitem [ref=f10e126]: Basic knowledge of programming or scripting languages is a plus.
+                    - listitem [ref=f10e127]: Strong analytical and problem-solving skills.
+                    - listitem [ref=f10e128]: Excellent communication and teamwork abilities.
+                    - listitem [ref=f10e129]: Ability to work independently in a remote environment while managing time effectively.
+              - generic [ref=f10e131]:
+                - paragraph [ref=f10e136]: No media was provided.
+                - generic [ref=f10e137] [cursor=pointer]:
+                  - heading "About lightwave" [level=4] [ref=f10e138]
+                  - paragraph [ref=f10e139]: No company description provided.
+          - generic [ref=f10e140]:
+            - generic [ref=f10e141]:
+              - heading "Job Snapshot" [level=3] [ref=f10e142]
+              - generic [ref=f10e144]:
+                - generic [ref=f10e145]:
+                  - paragraph [ref=f10e146]: "0"
+                  - paragraph [ref=f10e147]: Resume Screening
+                - generic [ref=f10e148]:
+                  - paragraph [ref=f10e149]: "0"
+                  - paragraph [ref=f10e150]: In Progress
+                - generic [ref=f10e151]:
+                  - paragraph [ref=f10e152]: "0"
+                  - paragraph [ref=f10e153]: Hired
+                - generic [ref=f10e154]:
+                  - paragraph [ref=f10e155]: "0"
+                  - paragraph [ref=f10e156]: Rejected
+              - paragraph [ref=f10e157]: No recent activity
+            - generic [ref=f10e158]:
+              - heading "Hiring Stages" [level=3] [ref=f10e159]
+              - generic [ref=f10e161]:
+                - generic [ref=f10e162]:
+                  - generic [ref=f10e163]: "1"
+                  - generic [ref=f10e166]:
+                    - paragraph [ref=f10e167]: Resume Screening
+                    - paragraph [ref=f10e168]: "Min passing score: 50%"
+                - generic [ref=f10e169]:
+                  - generic [ref=f10e170]: "2"
+                  - generic [ref=f10e173]:
+                    - paragraph [ref=f10e174]: Pre-Screening Call
+                    - paragraph [ref=f10e175]: "Min passing score: 60%"
+                - generic [ref=f10e176]:
+                  - generic [ref=f10e177]: "3"
+                  - paragraph [ref=f10e181]: AI Interview
+                - generic [ref=f10e182]:
+                  - generic [ref=f10e183]: "4"
+                  - paragraph [ref=f10e187]: Technical Interview
+                - generic [ref=f10e188]:
+                  - generic [ref=f10e189]: "5"
+                  - paragraph [ref=f10e193]: Panel Interview
+                - generic [ref=f10e194]:
+                  - generic [ref=f10e195]: "6"
+                  - paragraph [ref=f10e199]: HR Interview
+                - generic [ref=f10e200]:
+                  - generic [ref=f10e201]: "7"
+                  - paragraph [ref=f10e204]: Skill Assessment
+            - generic [ref=f10e206]:
+              - heading "Hiring team" [level=3] [ref=f10e207]
+              - generic [ref=f10e208]:
+                - generic "archana" [ref=f10e209]:
+                  - img "archana" [ref=f10e210]
+                - generic "kishan" [ref=f10e211]: K
+                - generic "nakula" [ref=f10e212]: "N"
+                - generic "srilatha" [ref=f10e213]: S

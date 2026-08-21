@@ -1,0 +1,145 @@
+- generic [ref=f8e1]:
+  - alert [ref=f8e9]
+  - generic [ref=f8e10]:
+    - complementary [ref=f8e12]:
+      - generic [ref=f8e13]:
+        - img "logo" [ref=f8e16]
+        - generic [ref=f8e17]:
+          - generic:
+            - generic:
+              - img "Dashboard"
+          - link [ref=f8e18] [cursor=pointer]:
+            - /url: /jobs
+            - img "Jobs" [ref=f8e20]
+          - link [ref=f8e21] [cursor=pointer]:
+            - /url: /assessments?tab=library&view=grid
+            - img "Assessments" [ref=f8e23]
+          - link [ref=f8e24] [cursor=pointer]:
+            - /url: /applicants
+            - img "Applicants" [ref=f8e26]
+          - generic:
+            - generic:
+              - img "Reports"
+          - generic:
+            - generic:
+              - img "Messaging"
+      - generic [ref=f8e27]:
+        - link [ref=f8e29] [cursor=pointer]:
+          - /url: /notification
+          - img "Notification" [ref=f8e31]
+        - link [ref=f8e32] [cursor=pointer]:
+          - /url: /settings/organization-profile?from=%2Fjobs
+          - img "Settings" [ref=f8e34]
+        - button "admin" [ref=f8e35]:
+          - img "admin" [ref=f8e37]
+          - generic: Profile
+    - main [ref=f8e38]:
+      - generic [ref=f8e40]:
+        - generic [ref=f8e41]:
+          - generic [ref=f8e42]:
+            - button [ref=f8e43] [cursor=pointer]
+            - generic [ref=f8e47]:
+              - paragraph [ref=f8e48]: Create job
+              - paragraph [ref=f8e49]: Configure job details
+          - generic [ref=f8e50]:
+            - button "01 Basics" [ref=f8e51] [cursor=pointer]:
+              - generic [ref=f8e52]: "01"
+              - generic [ref=f8e53]: Basics
+            - button "Locked Competencies" [ref=f8e54] [cursor=pointer]:
+              - img "Locked" [ref=f8e56]
+              - generic [ref=f8e57]: Competencies
+            - button "Locked Hiring Stages" [ref=f8e58] [cursor=pointer]:
+              - img "Locked" [ref=f8e60]
+              - generic [ref=f8e61]: Hiring Stages
+            - button "Locked Review & Publish" [ref=f8e62] [cursor=pointer]:
+              - img "Locked" [ref=f8e64]
+              - generic [ref=f8e65]: Review & Publish
+        - generic [ref=f8e67]:
+          - generic [ref=f8e68]:
+            - generic [ref=f8e70]:
+              - generic [ref=f8e71]:
+                - generic [ref=f8e73]:
+                  - generic: Job title
+                  - textbox "Job title" [ref=f8e74]
+                - paragraph [ref=f8e192]: Job title is required
+              - generic [ref=f8e76]:
+                - combobox [ref=f8e77] [cursor=pointer]:
+                  - generic [ref=f8e79]:
+                    - generic: Select industry & sub-industry
+                    - generic [ref=f8e80]: Select industry & sub-industry
+                - textbox [ref=f8e84]
+            - generic [ref=f8e86]:
+              - generic [ref=f8e87]:
+                - combobox [ref=f8e88] [cursor=pointer]:
+                  - generic [ref=f8e90]:
+                    - generic: Select location
+                    - generic [ref=f8e91]: Select location
+                - textbox [ref=f8e95]
+                - paragraph [ref=f8e193]: Location is required
+              - generic [ref=f8e96]:
+                - combobox [ref=f8e97] [cursor=pointer]:
+                  - generic [ref=f8e99]:
+                    - generic: Select work style
+                    - generic [ref=f8e100]: Select work style
+                - textbox [ref=f8e104]
+                - paragraph [ref=f8e194]: Work style is required
+            - generic [ref=f8e105]:
+              - generic [ref=f8e106]:
+                - combobox [ref=f8e107] [cursor=pointer]:
+                  - generic [ref=f8e109]:
+                    - generic: Employment type
+                    - generic [ref=f8e110]: Employment type
+                - textbox [ref=f8e114]
+                - paragraph [ref=f8e195]: Employment type is required
+              - generic [ref=f8e115]:
+                - combobox [ref=f8e116] [cursor=pointer]:
+                  - generic [ref=f8e118]:
+                    - generic: Experience optional
+                    - generic [ref=f8e119]: Experience optional
+                - textbox [ref=f8e123]
+              - generic [ref=f8e126]:
+                - generic: No. of openings
+                - spinbutton [ref=f8e127]: "1"
+            - generic [ref=f8e129]:
+              - generic [ref=f8e130]:
+                - combobox [ref=f8e131] [cursor=pointer]:
+                  - generic [ref=f8e133]:
+                    - generic: Currency
+                    - generic [ref=f8e134]: Currency
+                - textbox [ref=f8e138]
+                - paragraph [ref=f8e196]: Currency is required
+              - generic [ref=f8e139]:
+                - combobox [ref=f8e140] [cursor=pointer]:
+                  - generic [ref=f8e142]:
+                    - generic: Salary range
+                    - generic [ref=f8e143]: Salary range
+                - textbox [ref=f8e147]
+                - paragraph [ref=f8e197]: Salary range is required
+              - generic [ref=f8e148]:
+                - combobox [ref=f8e149] [cursor=pointer]:
+                  - generic [ref=f8e151]:
+                    - generic: e.g. Yearly
+                    - generic [ref=f8e152]: e.g. Yearly
+                - textbox [ref=f8e156]
+                - paragraph [ref=f8e198]: Duration is required
+            - button "Add a custom input field" [ref=f8e158] [cursor=pointer]
+          - complementary [ref=f8e161]:
+            - generic [ref=f8e163]:
+              - heading "Add job deadline" [level=2] [ref=f8e164]
+              - generic [ref=f8e165]:
+                - button "Select a date" [ref=f8e166]
+                - paragraph [ref=f8e199]: Deadline is required
+            - generic [ref=f8e170]:
+              - generic [ref=f8e172] [cursor=pointer]:
+                - checkbox "Archive job when positions are closed" [ref=f8e173]
+                - checkbox [ref=f8e174]
+                - generic [ref=f8e175]: Archive job when positions are closed
+              - generic [ref=f8e177] [cursor=pointer]:
+                - checkbox "Make video-introductions mandatory" [checked] [ref=f8e178]
+                - checkbox [checked] [ref=f8e182]
+                - generic [ref=f8e183]: Make video-introductions mandatory
+              - generic [ref=f8e185] [cursor=pointer]:
+                - checkbox "Hide salary information" [ref=f8e186]
+                - checkbox [ref=f8e187]
+                - generic [ref=f8e188]: Hide salary information
+        - button "Submit Details" [active] [ref=f8e190] [cursor=pointer]

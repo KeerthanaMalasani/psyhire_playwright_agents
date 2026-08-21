@@ -1,0 +1,25 @@
+import { test, expect } from '@playwright/test';
+import { signIn } from '../pages/Auth';
+import { ProfilePage } from '../pages/ProfilePage';
+import { SettingsPage } from '../pages/SettingsPage';
+test('Maintain profile and organization settings', async ({ page }) => {
+  await signIn(page);
+  const profile = new ProfilePage(page);
+  await profile.open();
+  await expect(profile.heading).toBeVisible();
+  await expect(profile.editButton).toBeVisible();
+  await expect(profile.deleteButton).toBeVisible();
+  await profile.inAppSwitch.click();
+  await profile.inAppSwitch.click();
+  await profile.emailSwitch.click();
+  await profile.emailSwitch.click();
+  await profile.deleteButton.click();
+  await expect(page.getByText(/This action is permanent/)).toBeVisible();
+  await page.getByRole('button', { name: /cancel/i }).click();
+  const settings = new SettingsPage(page);
+  await settings.open();
+  await expect(settings.heading).toBeVisible();
+  await expect(settings.organizationName).toBeVisible();
+  await expect(settings.timezone).toBeVisible();
+  await expect(settings.saveButton).toBeVisible();
+});

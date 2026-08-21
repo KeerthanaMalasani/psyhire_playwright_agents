@@ -1,0 +1,55 @@
+- generic [active] [ref=f2e1]:
+  - alert [ref=f2e9]
+  - generic [ref=f2e10]:
+    - complementary [ref=f2e12]:
+      - generic [ref=f2e13]:
+        - img "logo" [ref=f2e16]
+        - generic [ref=f2e17]:
+          - generic:
+            - generic:
+              - img "Dashboard"
+          - link [ref=f2e18] [cursor=pointer]:
+            - /url: /jobs
+            - img "Jobs" [ref=f2e20]
+          - link [ref=f2e21] [cursor=pointer]:
+            - /url: /assessments?tab=library&view=grid
+            - img "Assessments" [ref=f2e23]
+          - link [ref=f2e24] [cursor=pointer]:
+            - /url: /applicants
+            - img "Applicants" [ref=f2e26]
+          - generic:
+            - generic:
+              - img "Reports"
+          - generic:
+            - generic:
+              - img "Messaging"
+      - generic [ref=f2e27]:
+        - link [ref=f2e29] [cursor=pointer]:
+          - /url: /notification
+          - img "Notification" [ref=f2e31]
+        - link [ref=f2e32] [cursor=pointer]:
+          - /url: /settings/organization-profile?from=%2Fdashboard
+          - img "Settings" [ref=f2e34]
+        - button "admin" [ref=f2e35]:
+          - img "admin" [ref=f2e37]
+          - generic: Profile
+    - main [ref=f2e38]:
+      - generic [ref=f2e40]:
+        - generic [ref=f2e42]:
+          - generic [ref=f2e43]:
+            - heading "Assessment" [level=2] [ref=f2e44]
+            - paragraph [ref=f2e45]: Manage and customize your assessments
+          - button "Create Assessment" [disabled] [ref=f2e47]
+        - generic [ref=f2e49]:
+          - generic [ref=f2e50]:
+            - generic [ref=f2e51]:
+              - button "Library" [ref=f2e52] [cursor=pointer]
+              - button "My Assessment" [ref=f2e54] [cursor=pointer]
+            - generic [ref=f2e56]:
+              - generic [ref=f2e63]:
+                - generic: Search assessment by name, role
+                - textbox "Search assessment by name, role" [ref=f2e64]
+              - generic [ref=f2e65]:
+                - button "Grid" [ref=f2e66] [cursor=pointer]
+                - button "List" [ref=f2e68] [cursor=pointer]
+          - generic [ref=f2e70]: Loading assessments...

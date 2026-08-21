@@ -1,0 +1,16 @@
+{
+  "name": "psyhire_playwright",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test:auto": "npx playwright test --project=chromium  && powershell -Command \"$date = Get-Date -Format 'yyyy-MM-dd_HH-mm-ss'; Compress-Archive -Path playwright-report -DestinationPath \\\"$env:USERPROFILE\\\\Downloads\\\\playwright-report-$date.zip\\\" -Force\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.2.0"
+  }
+}

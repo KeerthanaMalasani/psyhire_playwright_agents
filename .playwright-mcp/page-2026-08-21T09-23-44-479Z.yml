@@ -1,0 +1,38 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - banner [ref=e6]:
+      - img "psyHire" [ref=e7]
+    - main [ref=e8]:
+      - generic [ref=e10]:
+        - generic [ref=e12]:
+          - generic [ref=e13]:
+            - generic [ref=e14]:
+              - heading "Get started" [level=1] [ref=e15]
+              - img "union icon" [ref=e16]
+            - paragraph [ref=e17]: Sign in or sign up to continue
+          - generic [ref=e18]:
+            - generic [ref=e21]:
+              - generic: Enter your email address
+              - textbox "Enter your email address" [ref=e22]
+            - button "Continue" [disabled] [ref=e27]
+        - link "Schedule a Demo" [ref=e29] [cursor=pointer]:
+          - /url: https://cal.com/aptagrim/ats
+    - contentinfo [ref=e30]:
+      - generic [ref=e31]:
+        - heading "Talent Ecosystem for High Performance Teams" [level=2] [ref=e33]: TalentEcosystemfor HighPerformanceTeams
+        - generic [ref=e34]:
+          - paragraph [ref=e35]: Trusted by
+          - generic [ref=e36]:
+            - img "company logo" [ref=e38]
+            - img "company logo" [ref=e40]
+            - img "company logo" [ref=e42]
+            - img "company logo" [ref=e44]
+            - img "company logo" [ref=e46]
+      - paragraph [ref=e48]:
+        - text: By clicking continue, you agree to our
+        - link "Terms" [ref=e49] [cursor=pointer]:
+          - /url: /terms
+        - text: and
+        - link "Privacy Policy" [ref=e50] [cursor=pointer]:
+          - /url: /privacy-policy
+  - alert [ref=e51]
